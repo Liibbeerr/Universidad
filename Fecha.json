@@ -1,0 +1,16 @@
+[
+    {
+        "Nombre": "liber",
+        "Contrase\u00f1a": "9786ty",
+        "Cantidad de personas": 2,
+        "Elecci\u00f3n": "Juegos de mesa \ud83c\udfb2",
+        "Fecha": "2026-02-02",
+        "Hora de inicio": "10:00:00",
+        "Hora de finalizaci\u00f3n": "14:04:00",
+        "Recursos": {
+            "Juego": "Rummikub",
+            "Mesa": "Mesa para 4",
+            "Instructor": "Ninguno"
+        }
+    }
+]
