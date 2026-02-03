@@ -1,3 +1,17 @@
-Este es un organizador de eventos donde puedes reservar en un local de juegos de mesa, consolas y computadoras,
-este abre a las 10:00 hasta las 18:00, en este tu ingresas lo que quieres reservar (juegos de mesa, consolas y computadoras) que quieras reservar,
-adems de un nombre para la reserva con una contraseña para verificar,
+Este proyecto consiste en un organizador de eventos diseñado para gestionar reservas en un local de entretenimiento
+que ofrece juegos de mesa, consolas y computadoras. El establecimiento funciona en un horario de 10:00 a 18:00 horas,
+y la aplicación permite a los usuarios seleccionar el tipo de recurso que desean reservar, asignar un nombre a la reserva
+y establecer una contraseña de verificación. Además, se especifican la fecha, la hora de inicio y la hora de finalización,
+con la condición de que cada reserva tenga una duración mínima de una hora. Todas las reservas se almacenan en un archivo JSON,
+lo que garantiza un manejo sencillo y estructurado de la información.
+
+
+Estructura del proyecto:
+-Main.py: archivo principal que inicia la aplicación.
+-Inicio.py: módulo que gestiona la pantalla inicial y la navegación dentro de la aplicación.
+-Reservas.py: módulo para crear y administrar reservas.
+-Eliminar_evento.py: lógica para eliminar reservas con validaciones de seguridad.
+-Calendario.py: gestión de fechas y eventos asociados.
+-Juegos.py: módulo que organiza y muestra las opciones de juegos disponibles.
+-Validaciones.py: funciones de validación de datos y entradas del usuario.
+-Fecha.json: archivo donde se almacenan las reservas en formato JSON.
