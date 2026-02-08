@@ -15,3 +15,12 @@ Estructura del proyecto:
 -Juegos.py: módulo que organiza y muestra las opciones de juegos disponibles.
 -Validaciones.py: funciones de validación de datos y entradas del usuario.
 -Fecha.json: archivo donde se almacenan las reservas en formato JSON.
+
+Pasos para ejecutar el código:
+Introducir en consola: 1- "venv\Scripts\activate"
+2- "streamlit run Main.py"
+
+Bibliotecas usadas:
+-streamlit
+-json
+-datetime
