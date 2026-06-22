@@ -90,6 +90,7 @@ def Recursos_jm(dt):
         if juego == "Dungeons & Dragons":
             if cant_pers < 3:
                 st.warning("Para jugar D&D tiene que haber un mínimo de 3 personas")
+                return False
             if instructor != "Diego (Dungeon Master)":
                 st.warning("Para jugar D&D el DM solo puede ser diego ")
                 return False
