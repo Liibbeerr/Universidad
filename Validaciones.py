@@ -39,7 +39,7 @@ def Ver_hora(h1,h2):
     if hora_h1 == hora_h2 and minutos_h1 == minutos_h2 and segundos_h1 == segundos_h2:
         st.error("La hora de inicio no puede ser la misma de la hora de finalización")
         return False
-    elif (hora_h2 >18 and minutos_h2 != 0) or (hora_h1 >18 and minutos_h1 != 0):
+    elif (hora_h2 >18 or (hora_h2 == 18 and minutos_h2 > 0)):
         st.error("Digite una hora antes de las 18:00")
         return False
     elif hora_h1 <10 or hora_h2 <10:
