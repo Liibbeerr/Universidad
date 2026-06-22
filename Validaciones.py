@@ -238,20 +238,28 @@ def Recursos_pc(dt):
                     "Computadora 4 (Gama alta)"]
     pc_gama_media = ["Computadora 5 (Gama media)", "Computadora 6 (Gama media)", "Computadora 7 (Gama media)",
                      "Computadora 8 (Gama media)"]
-    # pc_gama_baja = ["Computadora 9 (Gama baja)","Computadora 10 (Gama baja)"]
+    pc_gama_baja = ["Computadora 9 (Gama baja)","Computadora 10 (Gama baja)"]
 
     juego_gama_alta = ["Valorant", "Counter-Strike 2", "Call of Duty: Warzone", "Apex Legends"]
     juego_gama_media = ["Dota", "League of Legends", "Terraria", "Overwatch 2"]
-    # juego_gama_baja=["Minecraft", "Among Us", "Stardew Valley", "Team Fortress 2"]
+    juego_gama_baja=["Minecraft", "Among Us", "Stardew Valley", "Team Fortress 2"]
 
     for i in juego:
+        compatible = False
         for j in pc:
-            if i in juego_gama_alta and j not in pc_gama_alta:
-                st.warning("No puedes jugar juegos de alta gama en computadoras que no cumplan los requisitos")
-                return False
-            if i in juego_gama_media and j not in pc_gama_alta + pc_gama_media:
-                st.warning("No puedes jugar juegos de alta media en computadoras que no cumplan los requisitos")
-                return False
+            if i in juego_gama_alta and j in pc_gama_alta:
+                compatible = True
+                break
+            if i in juego_gama_media and j in (pc_gama_alta + pc_gama_media):
+                compatible = True
+                break
+            if i in juego_gama_baja and j in (pc_gama_baja + pc_gama_alta + pc_gama_media):
+                compatible = True
+                break
+
+        if not compatible:
+            st.warning(f"El juego {i} no es compatible con ninguna computadora")
+            return False
 
     if cant_pers != cant_pc:
         st.warning("No puede haber más de una persona por computadora")
